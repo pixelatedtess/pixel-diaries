@@ -3,17 +3,22 @@
   var box = document.getElementById("girlblogger-ring");
   if (!box || typeof ringMembers === "undefined") return;
 
+  var picture = ringFiles + "girlblogger-widget.gif";
+
   if (!document.getElementById("gbrw-style")) {
     var css = document.createElement("style");
     css.id = "gbrw-style";
     css.textContent =
-      ".gbrw{display:inline-block;max-width:100%;text-align:center;font:12px/1.6 Tahoma,Verdana,sans-serif;" +
-      "color:#6b4a55;background:#fff9fb;border:2px solid #f2a7bf;border-radius:12px;" +
-      "padding:8px 14px;box-shadow:3px 3px 0 #f6c9d7}" +
-      ".gbrw a{color:#d4577f;font-weight:bold;text-decoration:none}" +
-      ".gbrw a:hover{color:#a8325a;text-decoration:underline}" +
-      ".gbrw-title{display:block;font-size:13px;letter-spacing:1px;margin-bottom:2px}" +
-      ".gbrw-small{font-size:11px}";
+      ".gbrw{position:relative !important;display:inline-block;width:100%;max-width:420px;line-height:0;vertical-align:top;margin:0 auto}" +
+      ".gbrw img{display:block !important;width:100% !important;height:auto !important;margin:0 !important;padding:0 !important;" +
+        "border:0 !important;box-shadow:none !important;background:none !important;border-radius:0 !important}" +
+      ".gbrw a{position:absolute !important;display:block;border-radius:12px;transition:background .2s;text-decoration:none !important}" +
+      ".gbrw a:hover{background:rgba(247,184,204,.35)}" +
+      ".gbrw-hub{left:27%;top:8%;width:46%;height:70%}" +
+      ".gbrw-prev{left:12%;top:38%;width:15%;height:24%}" +
+      ".gbrw-next{left:73%;top:38%;width:15%;height:24%}" +
+      ".gbrw-rand{left:38%;top:78%;width:24%;height:12%}" +
+      ".gbrw-note{display:block;font:11px/1.5 Tahoma,Verdana,sans-serif;color:#6b4a55;text-align:center}";
     document.head.appendChild(css);
   }
 
@@ -32,16 +37,24 @@
 
   var n = ringMembers.length;
   function url(i) { return ringMembers[(i + n) % n].url; }
+  function link(cls, href, label) {
+    return '<a class="' + cls + '" href="' + href + '" title="' + label + '" aria-label="' + label + '"></a>';
+  }
 
-  var html = '<div class="gbrw"><a class="gbrw-title" href="' + ringHub + '">♡ ' + ringName + ' ♡</a>';
-  if (me === -1) {
-    html += '<span class="gbrw-small">this blog isn\'t in the ring yet!</span>';
-  } else if (n < 2) {
-    html += '<span class="gbrw-small">more members coming soon!</span>';
-  } else {
+  var html = '<div class="gbrw"><img src="' + picture + '" alt="' + ringName + '">' +
+    link("gbrw-hub", ringHub, ringName);
+
+  if (me !== -1 && n > 1) {
     var r = me;
     while (r === me) r = Math.floor(Math.random() * n);
-    html += '<a href="' + url(me - 1) + '">« prev</a> · <a href="' + url(r) + '">random</a> · <a href="' + url(me + 1) + '">next »</a>';
+    html += link("gbrw-prev", url(me - 1), "previous blog") +
+            link("gbrw-next", url(me + 1), "next blog") +
+            link("gbrw-rand", url(r), "random blog");
   }
-  box.innerHTML = html + '</div>';
+  html += '</div>';
+
+  if (me === -1) html += '<span class="gbrw-note">this blog isn\'t in the ring yet!</span>';
+  else if (n < 2) html += '<span class="gbrw-note">more members coming soon!</span>';
+
+  box.innerHTML = html;
 })();
