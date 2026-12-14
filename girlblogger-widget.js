@@ -39,3 +39,26 @@
     if ((here === u || here.indexOf(u + "/") === 0) && u.length > best) { me = i; best = u.length; }
   });
 
+  var n = ringMembers.length;
+  function url(i) { return ringMembers[(i + n) % n].url; }
+  function link(cls, href, label) {
+    return '<a class="' + cls + '" href="' + href + '" title="' + label + '" aria-label="' + label + '"></a>';
+  }
+
+  var html = '<div class="gbrw"><img src="' + picture + '" alt="' + ringName + '">' +
+    link("gbrw-hub", ringHub, ringName);
+
+  if (me !== -1 && n > 1) {
+    var r = me;
+    while (r === me) r = Math.floor(Math.random() * n);
+    html += link("gbrw-prev", url(me - 1), "previous blog") +
+            link("gbrw-next", url(me + 1), "next blog") +
+            link("gbrw-rand", url(r), "random blog");
+  }
+  html += '</div>';
+
+  if (me === -1) html += '<span class="gbrw-note">this blog isn\'t in the ring yet!</span>';
+  else if (n < 2) html += '<span class="gbrw-note">more members coming soon!</span>';
+
+  box.innerHTML = html;
+})();
