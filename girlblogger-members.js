@@ -2,8 +2,8 @@
 // to add someone: copy a member line, paste it at the bottom of the list, save. done!
 
 var ringName  = "girlblogger webring";
-var ringHub   = "https://foreverovercast.blogspot.com/p/girlblogger-webring.html";
-var ringFiles = "var ringFiles = "https://pixelatedtess.github.io/pixel-diaries/";";
+var ringHub   = "https://foreverovercast.blogspot.com/p/webring.html";
+var ringFiles = "https://pixelatedtess.github.io/pixel-diaries/";
 
 var ringMembers = [
   { name: "forever overcast", url: "https://foreverovercast.blogspot.com", button: "" },
