@@ -1,0 +1,11 @@
+// ♡ girlblogger webring: settings + member list ♡
+// to add someone: copy a member line, paste it at the bottom of the list, save. done!
+
+var ringName  = "girlblogger webring";
+var ringHub   = "https://foreverovercast.blogspot.com/p/girlblogger-webring.html";
+var ringFiles = "https://YOURSITE.neocities.org/";
+
+var ringMembers = [
+  { name: "forever overcast", url: "https://foreverovercast.blogspot.com", button: "" },
+  // { name: "their blog name", url: "https://theirblog.blogspot.com", button: "https://link-to-their-88x31-button.gif" },
+];
