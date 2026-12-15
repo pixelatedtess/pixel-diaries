@@ -7,6 +7,12 @@ var ringFiles = "https://pixelatedtess.github.io/pixel-diaries/";
 
 var ringMembers = [
    { name: "forever overcast", url: "https://foreverovercast.blogspot.com", button: "https://i.postimg.cc/4N17p9Wk/button-forever-2x.gif" },
-    { name: "zeroverse", url: "https://zer0verse.blogspot.com/", button: "" },
+   { name: "mary's bog", url: "https://crackmycrackerlikeasantahat.blogspot.com/", button: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCH2Y9IIpbzL4o-QvSMajQVUC19VPWHAwx7QBNjl2dVW5H1PRgFtCuG3l2bd3w2KumpqR8LdVyqld0mxPNySp_j6rMeOnGQNcYm3WuALcmvNtSno8HTNby6OMqH0DwSnGNWMsg5T4P3ywiN4xIygbO0r-agN54qvp-f3EbTDXPx-QTw3YhTl64f_FroRQL/s320/download.png" },
+    { name: "zeroverse", url: "https://zer0verse.blogspot.com/", button: "" }
+    { name: "jayla raye online", url: "https://jaylaraye.blogspot.com/", button: "https://jaylaraye.neocities.org/boton.png" },
+   { name: "honey plum fairie archives", url: "https://honeyplumfairiearchives.blogspot.com/", button: "" },
+    { name: "xoxo sonder", url: "https://xoxosonder.blogspot.com/", button: "" },
+    { name: "rad10 cat", url: "https://radiocatt.blogspot.com/", button: "" },
+    { name: "val's blog", url: "https://iloveandrewminyard.blogspot.com/", button: "" 
   // { name: "their blog name", url: "https://theirblog.blogspot.com", button: "https://link-to-their-88x31-button.gif" },
 ];
