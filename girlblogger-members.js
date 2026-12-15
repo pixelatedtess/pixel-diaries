@@ -15,6 +15,7 @@ var ringMembers = [
     { name: "rad10 cat", url: "https://radiocatt.blogspot.com/", button: "" },
     { name: "roses & nicotine", url: "https://bratwiththemostcake.blogspot.com/", button: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmg49Pmj0PBxjDsxRHVfoFNGlKrvuDFyGfzuzlMbXaCkGVapt0IjRSPr2jcbAtG3BGSwRSeXRdwJ8Tn6iKUF0FaEhg-2rMCjLh8gale4BBTS3zMoISlhLMAjJe3gHcIkqpKnHnEEADUOF7wv4XYCdNz1qNo-IUhkDkiWCLsXEmF_fQfzZps-6bLKU6itc/s1600/rosesnicotineyeah.png" },
     { name: "val's blog", url: "https://iloveandrewminyard.blogspot.com/", button: "" },
+   { name: "velvet confessions", url: "https://thevelvetconfessions.blogspot.com/", button: "" },
     { name: "the pink parlour", url: "https://fromthepinkparlour.blogspot.com/?m=1", button: "" },
   // { name: "their blog name", url: "https://theirblog.blogspot.com", button: "https://link-to-their-88x31-button.gif" },
 ];
