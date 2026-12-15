@@ -13,6 +13,6 @@ var ringMembers = [
    { name: "honey plum fairie archives", url: "https://honeyplumfairiearchives.blogspot.com/", button: "" },
     { name: "xoxo sonder", url: "https://xoxosonder.blogspot.com/", button: "" },
     { name: "rad10 cat", url: "https://radiocatt.blogspot.com/", button: "" },
-    { name: "val's blog", url: "https://iloveandrewminyard.blogspot.com/", button: "" 
+    { name: "val's blog", url: "https://iloveandrewminyard.blogspot.com/", button: "" },
   // { name: "their blog name", url: "https://theirblog.blogspot.com", button: "https://link-to-their-88x31-button.gif" },
 ];
