@@ -32,33 +32,60 @@
       .replace(/[?#].*$/, "").replace(/\/+$/, "");
   }
 
-  var here = clean(location.href);
-  var me = -1, best = 0;
-  ringMembers.forEach(function (m, i) {
-    var u = clean(m.url);
-    if ((here === u || here.indexOf(u + "/") === 0) && u.length > best) { me = i; best = u.length; }
-  });
+  // members who haven't been checked yet count as active
+  function isActive(m) {
+    var all = (window.ringStatus && window.ringStatus.members) || {};
+    var s = all[m.url];
+    return !s || s.status === "ok";
+  }
 
-  var n = ringMembers.length;
-  function url(i) { return ringMembers[(i + n) % n].url; }
   function link(cls, href, label) {
     return '<a class="' + cls + '" href="' + href + '" title="' + label + '" aria-label="' + label + '"></a>';
   }
 
-  var html = '<div class="gbrw"><img src="' + picture + '" alt="' + ringName + '">' +
-    link("gbrw-hub", ringHub, ringName);
+  function draw() {
+    var here = clean(location.href);
+    var n = ringMembers.length;
+    var me = -1, best = 0;
+    ringMembers.forEach(function (m, i) {
+      var u = clean(m.url);
+      if ((here === u || here.indexOf(u + "/") === 0) && u.length > best) { me = i; best = u.length; }
+    });
 
-  if (me !== -1 && n > 1) {
-    var r = me;
-    while (r === me) r = Math.floor(Math.random() * n);
-    html += link("gbrw-prev", url(me - 1), "previous blog") +
-            link("gbrw-next", url(me + 1), "next blog") +
-            link("gbrw-rand", url(r), "random blog");
+    var others = ringMembers.filter(function (m, i) { return i !== me && isActive(m); });
+
+    // walk around the ring until we reach an active blog
+    function step(dir) {
+      for (var k = 1; k < n; k++) {
+        var m = ringMembers[(me + dir * k + n) % n];
+        if (isActive(m)) return m.url;
+      }
+    }
+
+    var html = '<div class="gbrw"><img src="' + picture + '" alt="' + ringName + '">' +
+      link("gbrw-hub", ringHub, ringName);
+
+    if (me !== -1 && others.length) {
+      var random = others[Math.floor(Math.random() * others.length)];
+      html += link("gbrw-prev", step(-1), "previous blog") +
+              link("gbrw-next", step(1), "next blog") +
+              link("gbrw-rand", random.url, "random blog");
+    }
+    html += '</div>';
+
+    if (me === -1) html += '<span class="gbrw-note">this blog isn\'t in the ring yet!</span>';
+    else if (!others.length) html += '<span class="gbrw-note">more members coming soon!</span>';
+
+    box.innerHTML = html;
   }
-  html += '</div>';
 
-  if (me === -1) html += '<span class="gbrw-note">this blog isn\'t in the ring yet!</span>';
-  else if (n < 2) html += '<span class="gbrw-note">more members coming soon!</span>';
-
-  box.innerHTML = html;
+  // get the status file first; if it's missing, show everyone
+  if (window.ringStatus) {
+    draw();
+  } else {
+    var s = document.createElement("script");
+    s.src = ringFiles + "girlblogger-status.js";
+    s.onload = s.onerror = draw;
+    document.head.appendChild(s);
+  }
 })();
