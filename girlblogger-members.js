@@ -21,5 +21,9 @@ var ringMembers = [
     { name: "neverland, my love", url: "https://farewellneverl4nd.blogspot.com/", button: "" },
    { name: "the girl's gazette", url: "https://thegirlsgazette.blogspot.com/", button: "" },
     { name: "the pink parlour", url: "https://fromthepinkparlour.blogspot.com/?m=1", button: "" },
+    { name: "luv a kat", url: "https://luvkattttt.blogspot.com/", button: "" },
+     { name: "luv a kat", url: "https://luvkattttt.blogspot.com/", button: "" },
+       { name: "fairytopia", url: "https://wmmya.blogspot.com/", button: "https://i.postimg.cc/FzrxtjhV/IMG-7315.gif" },
+    { name: "lou's corner", url: "https://lous-corner.blogspot.com/", button: "" },
   // { name: "their blog name", url: "https://theirblog.blogspot.com", button: "https://link-to-their-88x31-button.gif" },
 ];
