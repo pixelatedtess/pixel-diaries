@@ -46,6 +46,15 @@ var ringStatus = {
     },
     "https://fromthepinkparlour.blogspot.com/?m=1": {
       "status": "ok"
+    },
+    "https://luvkattttt.blogspot.com/": {
+      "status": "no-widget"
+    },
+    "https://wmmya.blogspot.com/": {
+      "status": "no-widget"
+    },
+    "https://lous-corner.blogspot.com/": {
+      "status": "ok"
     }
   }
 };
