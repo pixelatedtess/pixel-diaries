@@ -19,6 +19,7 @@ var ringMembers = [
    { name: "local girl's journal", url: "https://intunesque.blogspot.com/", button: "" },
      { name: "kaiserion", url: "https://kaiserion.blogspot.com/", button: "https://i.imgur.com/EZwbSL9.gif" },
     { name: "neverland, my love", url: "https://farewellneverl4nd.blogspot.com/", button: "" },
+   { name: "the girl's gazette", url: "https://thegirlsgazette.blogspot.com/", button: "" },
     { name: "the pink parlour", url: "https://fromthepinkparlour.blogspot.com/?m=1", button: "" },
   // { name: "their blog name", url: "https://theirblog.blogspot.com", button: "https://link-to-their-88x31-button.gif" },
 ];
