@@ -18,8 +18,7 @@ var ringStatus = {
       "status": "ok"
     },
     "https://xoxosonder.blogspot.com/": {
-      "status": "offline",
-      "downSince": "2026-12-16T07:39:16.109Z"
+      "status": "ok"
     },
     "https://radiocatt.blogspot.com/": {
       "status": "ok"
@@ -37,8 +36,7 @@ var ringStatus = {
       "status": "ok"
     },
     "https://kaiserion.blogspot.com/": {
-      "status": "offline",
-      "downSince": "2026-12-16T07:39:16.109Z"
+      "status": "ok"
     },
     "https://farewellneverl4nd.blogspot.com/": {
       "status": "ok"
