@@ -1,0 +1,2 @@
+{ name: "blog name", url: "https://blog.blogspot.com/", button: "", alwaysShow: true },
+{ name: "blog name", url: "https://blog.blogspot.com/", button: "", widgetPage: "https://blog.blogspot.com/p/links.html" },
