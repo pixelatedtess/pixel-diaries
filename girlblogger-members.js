@@ -24,5 +24,8 @@ var ringMembers = [
     { name: "luv a kat", url: "https://luvkattttt.blogspot.com/", button: "" },
        { name: "fairytopia", url: "https://wmmya.blogspot.com/", button: "https://i.postimg.cc/FzrxtjhV/IMG-7315.gif" },
     { name: "lou's corner", url: "https://lous-corner.blogspot.com/", button: "" },
+     { name: "a stargirl's galaxy", url: "https://astargirlsgalaxy.blogspot.com/", button: "https://files.catbox.moe/o6olzz.gif" },
+    { name: "cheescake's diary", url: "https://mysecretdearvalentine.blogspot.com/", button: "" },
+    { name: "my secret garden", url: "https://myownlittlespaceiy.blogspot.com/", button: "" },
   // { name: "their blog name", url: "https://theirblog.blogspot.com", button: "https://link-to-their-88x31-button.gif" },
 ];
