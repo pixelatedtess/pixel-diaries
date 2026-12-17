@@ -1,6 +1,6 @@
 // ♡ made automatically, no need to edit this ♡
 var ringStatus = {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "members": {
     "https://foreverovercast.blogspot.com": {
       "status": "ok"
@@ -54,6 +54,15 @@ var ringStatus = {
       "status": "no-widget"
     },
     "https://lous-corner.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://astargirlsgalaxy.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://mysecretdearvalentine.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://myownlittlespaceiy.blogspot.com/": {
       "status": "ok"
     }
   }
