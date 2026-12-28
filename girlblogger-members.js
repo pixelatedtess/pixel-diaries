@@ -28,7 +28,7 @@ var ringMembers = [
     { name: "cheescake's diary", url: "https://mysecretdearvalentine.blogspot.com/", button: "" },
     { name: "my secret garden", url: "https://myownlittlespaceiy.blogspot.com/", button: "" },
    { name: "lavidadedanieladiaries", url: "https://lavidadedanieladiaries.blogspot.com/", button: "" },
-   { name: "what tamera does", url: "https://whattameradoes.blogspot.com/", button: "" },
+   { name: "what tamera does", url: "https://whattameradoes.blogspot.com/", button: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqAlQM8-0_dt9zV47tXn2xQTXG-bSUTpFBk3k5YbQ0f93vvfksWEFJ4B2HhLeugxodrHOgA3hFSGeZtvUw53bGtlyleMd8dpyFZ1Fhw6M0EAyHqtIC6OwG_iGON2iwOaRv2kyq51i-SdlsCQb-3tOSc6H6Cccnah57meG1XBNEzoH4mYgBzi8DK311mQk/s1600/button-88x31%20%281%29.gif" },
    { name: "girl of the decade", url: "https://girlofthedecade.blogspot.com/", button: "https://yesterhost.neocities.org/archive/buttons/button271.gif" },
    { name: "izzy's entries", url: "https://bellys-becoming.blogspot.com/", button: "" },
    { name: "diary of a wall bird", url: "https://diaryofawallbird.blogspot.com/", button: "" },
