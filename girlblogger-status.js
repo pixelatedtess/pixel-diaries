@@ -87,7 +87,7 @@ var ringStatus = {
       "status": "ok"
     },
     "https://dollespresso.blogspot.com/": {
-      "status": "ok"
+      "status": "no-widget"
     },
     "https://graydacray.blogspot.com/": {
       "status": "ok"
