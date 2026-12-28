@@ -1,6 +1,6 @@
 // ♡ made automatically, no need to edit this ♡
 var ringStatus = {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "members": {
     "https://foreverovercast.blogspot.com": {
       "status": "ok"
@@ -63,6 +63,33 @@ var ringStatus = {
       "status": "ok"
     },
     "https://myownlittlespaceiy.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://lavidadedanieladiaries.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://whattameradoes.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://girlofthedecade.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://bellys-becoming.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://diaryofawallbird.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://emoglobina5.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://rosellefable.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://dollespresso.blogspot.com/": {
+      "status": "ok"
+    },
+    "https://graydacray.blogspot.com/": {
       "status": "ok"
     }
   }
